@@ -14,7 +14,7 @@
 | `fix/*` | Corrección de errores detectados en `develop` o en las pruebas. Sale de `develop`. | La persona que corrige el error. |
 | `hotfix/*` | Error urgente en producción. Sale de `main` y se fusiona en `main` y en `develop`. | La persona responsable del despliegue. |
 
-No se hace push directo a `main` ni a `develop`. Ambas ramas estarán protegidas en GitHub para que solo se pueda fusionar mediante Pull Request.
+No se hace push directo a main ni a develop. Todo cambio entra mediante Pull Request y el equipo se compromete a respetarlo.
 
 #### Nombres de ramas
 
