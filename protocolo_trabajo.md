@@ -91,7 +91,7 @@ Los integrantes encargados de realizar las revisiones serán:
 
 - `@RobertoRedondo84`
 - `@miguelopez99`
-- `@TKL-F3N1X`
+- `@TKLF3N1X`
 - `@Xapuzon`
 
 Los revisores se repartirán según su disponibilidad y conocimientos sobre la funcionalidad desarrollada.
