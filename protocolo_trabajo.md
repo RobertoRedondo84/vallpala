@@ -67,3 +67,17 @@ Reglas:
 4. Se abre un PR hacia `develop` enlazado a la tarea del tablero.
 5. Tras la revisión (apartado 1.2), se fusiona con *squash merge* y se borra la rama.
 6. Al final de cada sprint, con las pruebas pasadas, `develop` se fusiona en `main` mediante PR.
+
+### 1.3 Definition of Done (DoD)
+
+Para considerar que una tarea está terminada y poder moverla a la columna `Done` de GitHub Projects, deberá cumplir los siguientes requisitos:
+
+| **N.º** | **Requisito** | **Condición para darlo por terminado** |
+|---------|---------------|----------------------------------------|
+| 1 | Funcionalidad completada | La tarea cumple lo que se había definido y funciona como se esperaba. |
+| 2 | Código revisado | Se ha abierto una Pull Request y ha sido revisada y aprobada siguiendo el procedimiento del apartado 1.2. |
+| 3 | Pruebas superadas | Se han realizado las pruebas necesarias y no se han encontrado errores pendientes. |
+| 4 | Integración realizada | Los cambios se han fusionado correctamente en la rama `develop` y no quedan conflictos. |
+| 5 | Documentación actualizada | Se ha actualizado la documentación cuando los cambios realizados lo requieren. |
+
+**Regla:** una tarea no podrá pasar a `Done` hasta que cumpla todos los requisitos anteriores. Si se detecta algún fallo durante las pruebas o la revisión, deberá corregirse antes de darla por terminada.
